@@ -1,0 +1,13 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/SFPro.otf",
+      "sha1": "e19df199e78d296e5b6491d4832a76756532ed43"
+    },
+    {
+      "path": "src/assets/fonts/SyncopateBold.otf",
+      "sha1": "ab2c025768251657170aea0b7b621f8ab47a098e"
+    }
+  ]
+}
